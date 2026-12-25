@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.csv
+*.xlsx
+*.zip
+*.pdf
+.env
+Vegetable Images/
+data/

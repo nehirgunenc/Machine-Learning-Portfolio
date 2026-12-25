@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+ucimlrepo
+torch
+torchvision
+pillow
+nltk
+gensim
+jupyterlab
